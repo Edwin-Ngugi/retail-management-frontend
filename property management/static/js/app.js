@@ -1,1 +1,0 @@
-console.log("Property Management System loaded.");
